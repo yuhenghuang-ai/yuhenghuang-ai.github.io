@@ -12,122 +12,189 @@
   <script src="./main.js" defer></script>
 </head>
 <body>
-  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol><symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol><symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8M8 17h5"/></symbol><symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol><symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></symbol></svg>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></symbol>
+  </svg>
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark" href="#about" aria-label="Yuheng Huang, home"><strong>Yuheng</strong> Huang<span class="brand-dot">.</span></a>
+      <a class="wordmark" href="#about" aria-label="Yuheng Huang, home"><strong>Yuheng</strong> Huang</a>
       <nav aria-label="Main navigation">
         <a href="#about" class="nav-link active" aria-current="location">About</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#publications" class="nav-link">Publications</a>
         <a href="#experience" class="nav-link">Experience</a>
-        <a href="./assets/resume-en.pdf" target="_blank" rel="noopener" class="nav-cv">CV <svg class="icon"><use href="#icon-arrow"/></svg></a>
+        <a href="./assets/resume-en.pdf" target="_blank" rel="noopener" class="nav-cv">CV</a>
       </nav>
       <div class="header-actions">
-        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false"><svg class="icon theme-sun"><use href="#icon-sun"/></svg><svg class="icon theme-moon"><use href="#icon-moon"/></svg></button>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+          <svg class="icon theme-sun"><use href="#icon-sun"/></svg>
+          <svg class="icon theme-moon"><use href="#icon-moon"/></svg>
+        </button>
       </div>
     </div>
   </header>
-  <main id="main" class="container">
-    <section id="about" class="about-section" aria-labelledby="name">
-      <div class="intro-heading"><p class="eyebrow">ROBOT LEARNING · REINFORCEMENT LEARNING</p><h1 id="name"><strong>Yuheng</strong> Huang <span lang="zh-CN">黄予恒</span></h1><p class="subtitle">Undergraduate in Artificial Intelligence · Zhejiang University</p></div>
-      <div class="about-layout">
+
+  <main id="main" class="container page-layout">
+    <aside class="author-profile" aria-label="Profile">
+      <img class="portrait" src="./assets/portrait-v3.jpg" width="822" height="822" alt="Yuheng Huang">
+      <h1 id="name" class="author-name"><span class="author-name-text"><strong>Yuheng</strong> Huang</span> <span class="author-name-zh" lang="zh-CN">黄予恒</span></h1>
+      <p class="author-role">Undergraduate in <span class="keep-together">Artificial Intelligence</span><br><a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener">Zhejiang University</a></p>
+      <p class="profile-location">Hangzhou, China</p>
+      <div class="profile-interests">
+        <p class="sidebar-label">Research Interests</p>
+        <p>Reinforcement Learning<br>Vision-Language-Action Models<br>World Models</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:david_huang@zju.edu.cn"><svg class="icon"><use href="#icon-mail"/></svg><span>Email</span></a>
+        <a href="./assets/resume-en.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#icon-file"/></svg><span>Curriculum Vitae</span></a>
+      </div>
+    </aside>
+
+    <div class="content-column">
+      <section id="about" class="about-section" aria-labelledby="about-title">
+        <div class="section-heading"><h2 id="about-title">About</h2></div>
         <div class="biography">
           <p>Hi, I’m Yuheng, an undergraduate in the <strong>Artificial Intelligence Honors Program</strong> at <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener">Zhejiang University</a>.</p>
           <p>My research interests lie in <strong>reinforcement learning</strong>, <strong>vision-language-action models</strong>, and <strong>world models</strong>. I’m interested in how agents learn from experience and adapt to new environments.</p>
-          <p>Since September 2025, I have worked with Prof. Changqing Zou at the <strong>State Key Laboratory of CAD&amp;CG, Zhejiang University</strong>. From July to September 2026, I was a summer research intern with Prof. Donglin Wang at <strong>MiLAB, Westlake University</strong>.</p>
-          <div class="contact-links"><a href="mailto:david_huang@zju.edu.cn"><svg class="icon"><use href="#icon-mail"/></svg><span>Email</span><svg class="icon tiny"><use href="#icon-arrow"/></svg></a><a href="./assets/resume-en.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#icon-file"/></svg><span>Curriculum Vitae</span><svg class="icon tiny"><use href="#icon-arrow"/></svg></a></div>
+          <p>Since September 2025, I have worked closely with <a href="https://plankson.github.io/" target="_blank" rel="noopener">Yunpeng Qing</a> under the supervision of Prof. <a href="https://changqingzou.weebly.com/" target="_blank" rel="noopener">Changqing Zou</a> at the <a href="http://www.cad.zju.edu.cn/" target="_blank" rel="noopener">State Key Laboratory of CAD&amp;CG</a>, <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener">Zhejiang University</a>. From July to September 2026, I was a summer research intern with Prof. <a href="https://en.westlake.edu.cn/faculty/donglin-wang.html" target="_blank" rel="noopener">Donglin Wang</a> at <a href="https://milab.westlake.edu.cn/" target="_blank" rel="noopener">MiLAB</a>, <a href="https://en.westlake.edu.cn/" target="_blank" rel="noopener">Westlake University</a>.</p>
         </div>
-        <aside class="profile" aria-label="Portrait, affiliation and research interests">
-          <div class="affiliation-mark"><img class="portrait" src="./assets/portrait-v3.jpg" width="822" height="822" alt="Yuheng Huang"><span class="affiliation-name">Zhejiang University</span><span class="profile-location">Hangzhou, China</span></div>
-          <div class="profile-interests"><span class="small-label">RESEARCH FOCUS</span><span>RL <i>/</i> VLA <i>/</i> World Models</span></div>
-        </aside>
-      </div>
-    </section>
+      </section>
 
-    <section id="education" class="education-section" aria-labelledby="education-title">
-      <div class="section-heading"><h2 id="education-title">Education</h2></div>
-      <article class="experience-row">
-        <div class="institution-icon"><img src="./assets/ZJU_icon.png" alt="" width="34" height="34" loading="lazy"></div>
-        <div>
-          <h3>Zhejiang University</h3>
-          <p class="experience-description">Bachelor of Engineering in Artificial Intelligence (Honors Program) · GPA: 92.36 / 100</p>
-        </div>
-        <p class="experience-date"><time datetime="2024-09">Sep 2024</time> – <time datetime="2028-06">Jun 2028</time> (expected)</p>
-      </article>
-    </section>
-
-    <section id="news" class="news-section" aria-labelledby="news-title">
-      <div class="section-heading"><h2 id="news-title">News</h2></div>
-      <div class="news-list">
-        <div class="news-item"><time datetime="2026-11-23">Nov 2026</time><p>Our preprint <a href="https://arxiv.org/abs/2611.30659" target="_blank" rel="noopener">ActField</a> is on arXiv. It models how actions change visual states over continuous time.</p></div>
-        <div class="news-item"><time datetime="2026-10">Oct 2026</time><p>Our preprint <a href="https://arxiv.org/abs/2610.34186" target="_blank" rel="noopener">HuGe</a> is on arXiv, exploring humanoid VLA learning from egocentric experience.</p></div>
-        <div class="news-item"><time datetime="2026-09">Sep 2026</time><p>Our preprint <a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">REFIT</a> is on arXiv. We study policy plasticity in offline-to-online RL.</p></div>
-        <div class="news-item"><time datetime="2026-07">Jul 2026</time><p>Started a summer research internship with <strong>MiLAB at Westlake University</strong>.</p></div>
-      </div>
-    </section>
-
-    <section id="publications" class="publications-section" aria-labelledby="publications-title">
-      <div class="section-heading"><h2 id="publications-title">Selected Publications</h2><span class="section-note">2026</span></div>
-      <p class="publication-note">* Equal contribution.</p>
-      <article class="paper" aria-labelledby="actfield-title">
-        <button class="paper-image" type="button" data-image="./assets/actfield-motivation.png"
-          data-caption="ActField · Action effects as continuous-time latent dynamics" aria-label="Enlarge ActField method diagram">
-          <span class="paper-tag">ActField</span>
-          <img src="./assets/actfield-motivation.png" width="2000" height="1646" loading="lazy"
-            alt="ActField cube-pushing example and continuous-time latent dynamics">
-          <span class="image-hint">View figure ↗</span>
-        </button>
-        <div class="paper-content">
-          <h3 id="actfield-title"><a href="https://arxiv.org/abs/2611.30659" target="_blank" rel="noopener">ActField: Learning Action Effects as Continuous-Time Latent Dynamics</a></h3>
-          <p class="authors">Yunpeng Qing<sup>*</sup>, <strong>Yuheng Huang<sup>*</sup></strong>, Changxu Wei, Yilun Kong, Yichen Shi, Shunyu Liu, Changqing Zou</p>
-          <p class="venue">Under review at CVPR 2027 <span>· Co-first author</span></p>
-          <p class="paper-description">An action-conditioned world model that predicts latent visual states by integrating a vector field over physical time.</p>
-          <div class="paper-links">
-            <a href="https://arxiv.org/abs/2611.30659" target="_blank" rel="noopener">arXiv <svg class="icon tiny"><use href="#icon-arrow"/></svg></a>
-            <a href="https://arxiv.org/pdf/2611.30659" target="_blank" rel="noopener">PDF <svg class="icon tiny"><use href="#icon-arrow"/></svg></a>
-            <a href="./assets/actfield.bib" download>BibTeX</a>
+      <section id="education" class="education-section" aria-labelledby="education-title">
+        <div class="section-heading"><h2 id="education-title">Education</h2></div>
+        <article class="experience-row">
+          <div class="institution-icon"><img src="./assets/ZJU_icon.png" alt="" width="34" height="34" loading="lazy"></div>
+          <div>
+            <h3><a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener">Zhejiang University</a></h3>
+            <p class="experience-description">Bachelor of Engineering in Artificial Intelligence (Honors Program) · GPA: 92.36 / 100</p>
           </div>
-          <details class="contribution">
-            <summary>My Contribution</summary>
-            <p>Led the main experiments on LIBERO, DROID, and BEHAVIOR, including baseline comparisons, action-effect probing, and ablations.</p>
-          </details>
-        </div>
-      </article>
-      <article class="paper" aria-labelledby="refit-title">
-        <button class="paper-image" type="button" data-image="./assets/REFIT_Demon.png" data-caption="REFIT · Policy distillation and partial freezing" aria-label="Enlarge REFIT method diagram"><span class="paper-tag">REFIT</span><img src="./assets/REFIT_Demon.png" width="1412" height="558" alt="REFIT method: offline teacher policy, distillation with partial freezing, and online student adaptation"><span class="image-hint">View figure ↗</span></button>
-        <div class="paper-content"><h3 id="refit-title"><a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">Policy Plasticity Matters in Offline-to-Online Reinforcement Learning: Refitting Offline Policies for Online Adaptation</a></h3><p class="authors"><strong>Yuheng Huang<sup>*</sup></strong>, Yunpeng Qing<sup>*</sup>, Yixiao Chi, Yilun Kong, Changqing Zou</p><p class="venue">Under review at ICLR 2027 <span>· Co-first author</span></p><p class="paper-description">Restoring policy plasticity for online adaptation through policy distillation and partial freezing.</p><div class="paper-links"><a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">arXiv <svg class="icon tiny"><use href="#icon-arrow"/></svg></a><a href="https://arxiv.org/pdf/2609.33127" target="_blank" rel="noopener">PDF <svg class="icon tiny"><use href="#icon-arrow"/></svg></a><a href="./assets/refit.bib" download>BibTeX</a></div><details class="contribution"><summary>My Contribution</summary><p>Proposed the core method, implemented it in JAX, and contributed to paper writing. Across 16 D4RL / OGBench tasks with 5 seeds, the paper reports aggregate score improvements of 35.4% over vanilla IQL and 20.3% over vanilla Cal-QL.</p></details></div>
-      </article>
-      <article class="paper" aria-labelledby="huge-title">
-        <button class="paper-image" type="button" data-image="./assets/HuGe_Demon.png" data-caption="HuGe · From egocentric experience to humanoid action" aria-label="Enlarge HuGe training diagram"><span class="paper-tag">HuGe</span><img src="./assets/HuGe_Demon.png" width="1344" height="848" loading="lazy" alt="HuGe training pipeline: egocentric pre-training, humanoid adaptation, and downstream fine-tuning"><span class="image-hint">View figure ↗</span></button>
-        <div class="paper-content"><h3 id="huge-title"><a href="https://arxiv.org/abs/2610.34186" target="_blank" rel="noopener">HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience</a></h3><p class="authors">Yang Liu<sup>*</sup>, Jiacheng Liu<sup>*</sup>, Hengtao Li<sup>*</sup>, <strong>Yuheng Huang</strong>, Zijian Yang, Ji Dai, Maoxin Wang, Yi Gao, Qishen Wang, Baohua Yin, Peiyang Li, Shuanghao Bai, Mingyang Sun, Pengxiang Ding, Jianqin Yin, Lixin Yang, Donglin Wang</p><p class="venue">Under review at CVPR 2027 <span>· Fourth author</span></p><p class="paper-description">Bridging human egocentric experience and humanoid robot data for generalist vision-language-action learning.</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.34186" target="_blank" rel="noopener">arXiv <svg class="icon tiny"><use href="#icon-arrow"/></svg></a><a href="https://arxiv.org/pdf/2610.34186" target="_blank" rel="noopener">PDF <svg class="icon tiny"><use href="#icon-arrow"/></svg></a><a href="./assets/huge.bib" download>BibTeX</a></div><details class="contribution"><summary>My Contribution</summary><p>Built the egocentric-to-robot visual adaptation pipeline using depth estimation, pose estimation, segmentation, inpainting, and robot-hand rendering. Evaluated the domain gap using Wan2.2, VideoMAE V2, and V-JEPA 2 features; the paper reports a 13.83%–33.54% reduction in Fréchet distance after visual adaptation.</p></details></div>
-      </article>
-    </section>
+          <p class="experience-date"><time datetime="2024-09">Sep 2024</time> – <time datetime="2028-06">Jun 2028</time> (expected)</p>
+        </article>
+      </section>
 
-    <section id="experience" class="experience-section" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title">Research Experience</h2></div>
-      <article class="experience-row">
-        <div class="institution-icon"><img src="./assets/ZJU_icon.png" alt="" width="34" height="34" loading="lazy"></div>
-        <div>
-          <h3>State Key Laboratory of CAD&amp;CG <span>· Zhejiang University</span></h3>
-          <p class="experience-description">Advisor: Prof. Changqing Zou · Reinforcement learning and world models</p>
+      <section id="news" class="news-section" aria-labelledby="news-title">
+        <div class="section-heading"><h2 id="news-title">News</h2></div>
+        <div class="news-list">
+          <div class="news-item news-featured"><time datetime="2026-12">Dec 2026</time><p>Our paper <a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">REFIT</a> has been accepted to <strong>ICLR 2027</strong>!</p></div>
+          <div class="news-item"><time datetime="2026-11-23">Nov 2026</time><p>Our preprint <a href="https://arxiv.org/abs/2611.30659" target="_blank" rel="noopener">ActField</a> is on arXiv. It models how actions change visual states over continuous time.</p></div>
+          <div class="news-item"><time datetime="2026-10">Oct 2026</time><p>Our preprint <a href="https://arxiv.org/abs/2610.34186" target="_blank" rel="noopener">HuGe</a> is on arXiv, exploring humanoid VLA learning from egocentric experience.</p></div>
+          <div class="news-item"><time datetime="2026-09">Sep 2026</time><p>Our preprint <a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">REFIT</a> is on arXiv. We study policy plasticity in offline-to-online RL.</p></div>
+          <div class="news-item"><time datetime="2026-07">Jul 2026</time><p>Started a summer research internship with <a href="https://milab.westlake.edu.cn/" target="_blank" rel="noopener">MiLAB</a> at <a href="https://en.westlake.edu.cn/" target="_blank" rel="noopener">Westlake University</a>.</p></div>
         </div>
-        <p class="experience-date"><time datetime="2025-09">Sep 2025</time> – Present</p>
-      </article>
-      <article class="experience-row">
-        <div class="institution-icon"><img src="./assets/Westlake_icon.png" alt="" width="34" height="34" loading="lazy"></div>
-        <div>
-          <h3>MiLAB <span>· Westlake University</span></h3>
-          <p class="experience-description">Summer Research Intern · Advisor: Prof. Donglin Wang · Egocentric data and VLA</p>
-        </div>
-        <p class="experience-date"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-09">Sep 2026</time></p>
-      </article>
-    </section>
+      </section>
 
-    <div class="contact-bottom"><svg class="icon"><use href="#icon-mail"/></svg><a href="mailto:david_huang@zju.edu.cn">david_huang@zju.edu.cn</a><p>The best way to get in touch.</p></div>
+      <section id="publications" class="publications-section" aria-labelledby="publications-title">
+        <div class="section-heading"><h2 id="publications-title">Selected Publications</h2><span class="section-note">2026</span></div>
+        <p class="publication-note">* Equal contribution.</p>
+
+        <article class="paper" aria-labelledby="actfield-title">
+          <button class="paper-image" type="button" data-image="./assets/actfield-motivation.png" data-caption="ActField · Action effects as continuous-time latent dynamics" aria-label="Enlarge ActField method diagram">
+            <span class="paper-tag">ActField</span>
+            <img src="./assets/actfield-motivation.png" width="2000" height="1646" loading="lazy" alt="ActField cube-pushing example and continuous-time latent dynamics">
+            <span class="image-hint">Click to enlarge</span>
+          </button>
+          <div class="paper-content">
+            <h3 id="actfield-title"><a href="https://arxiv.org/abs/2611.30659" target="_blank" rel="noopener">ActField: Learning Action Effects as Continuous-Time Latent Dynamics</a></h3>
+            <p class="authors"><a href="https://plankson.github.io/" target="_blank" rel="noopener">Yunpeng Qing</a><sup>*</sup>, <strong>Yuheng Huang<sup>*</sup></strong>, Changxu Wei, Yilun Kong, Yichen Shi, Shunyu Liu, Changqing Zou</p>
+            <p class="venue">Under review at CVPR 2027 <span>· Co-first author</span></p>
+            <p class="paper-description">An action-conditioned world model that predicts latent visual states by integrating a vector field over physical time.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2611.30659" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://arxiv.org/pdf/2611.30659" target="_blank" rel="noopener">PDF</a>
+              <a href="./assets/actfield.bib" download>BibTeX</a>
+            </div>
+            <details class="contribution">
+              <summary>My Contribution</summary>
+              <p>Led the main experiments on LIBERO, DROID, and BEHAVIOR, including baseline comparisons, action-effect probing, and ablations.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="paper" aria-labelledby="refit-title">
+          <button class="paper-image" type="button" data-image="./assets/REFIT_Demon.png" data-caption="REFIT · Policy distillation and partial freezing" aria-label="Enlarge REFIT method diagram">
+            <span class="paper-tag">REFIT</span>
+            <img src="./assets/REFIT_Demon.png" width="1412" height="558" alt="REFIT method: offline teacher policy, distillation with partial freezing, and online student adaptation">
+            <span class="image-hint">Click to enlarge</span>
+          </button>
+          <div class="paper-content">
+            <h3 id="refit-title"><a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">Policy Plasticity Matters in Offline-to-Online Reinforcement Learning: Refitting Offline Policies for Online Adaptation</a></h3>
+            <p class="authors"><strong>Yuheng Huang<sup>*</sup></strong>, <a href="https://plankson.github.io/" target="_blank" rel="noopener">Yunpeng Qing</a><sup>*</sup>, Yixiao Chi, Yilun Kong, Changqing Zou</p>
+            <p class="venue">Accepted to ICLR 2027 <span>· Co-first author</span></p>
+            <p class="paper-description">Restoring policy plasticity for online adaptation through policy distillation and partial freezing.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2609.33127" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://arxiv.org/pdf/2609.33127" target="_blank" rel="noopener">PDF</a>
+              <a href="./assets/refit.bib" download>BibTeX</a>
+            </div>
+            <details class="contribution">
+              <summary>My Contribution</summary>
+              <p>Proposed the core method, implemented it in JAX, and contributed to paper writing. Across 16 D4RL / OGBench tasks with 5 seeds, the paper reports aggregate score improvements of 35.4% over vanilla IQL and 20.3% over vanilla Cal-QL.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="paper" aria-labelledby="huge-title">
+          <button class="paper-image" type="button" data-image="./assets/HuGe_Demon.png" data-caption="HuGe · From egocentric experience to humanoid action" aria-label="Enlarge HuGe training diagram">
+            <span class="paper-tag">HuGe</span>
+            <img src="./assets/HuGe_Demon.png" width="1344" height="848" loading="lazy" alt="HuGe training pipeline: egocentric pre-training, humanoid adaptation, and downstream fine-tuning">
+            <span class="image-hint">Click to enlarge</span>
+          </button>
+          <div class="paper-content">
+            <h3 id="huge-title"><a href="https://arxiv.org/abs/2610.34186" target="_blank" rel="noopener">HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience</a></h3>
+            <p class="authors">Yang Liu<sup>*</sup>, Jiacheng Liu<sup>*</sup>, Hengtao Li<sup>*</sup>, <strong>Yuheng Huang</strong>, Zijian Yang, Ji Dai, Maoxin Wang, Yi Gao, Qishen Wang, Baohua Yin, Peiyang Li, Shuanghao Bai, Mingyang Sun, Pengxiang Ding, Jianqin Yin, Lixin Yang, Donglin Wang</p>
+            <p class="venue">Under review at CVPR 2027 <span>· Fourth author</span></p>
+            <p class="paper-description">Bridging human egocentric experience and humanoid robot data for generalist vision-language-action learning.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2610.34186" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://arxiv.org/pdf/2610.34186" target="_blank" rel="noopener">PDF</a>
+              <a href="./assets/huge.bib" download>BibTeX</a>
+            </div>
+            <details class="contribution">
+              <summary>My Contribution</summary>
+              <p>Built the egocentric-to-robot visual adaptation pipeline using depth estimation, pose estimation, segmentation, inpainting, and robot-hand rendering. Evaluated the domain gap using Wan2.2, VideoMAE V2, and V-JEPA 2 features; the paper reports a 13.83%–33.54% reduction in Fréchet distance after visual adaptation.</p>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section id="experience" class="experience-section" aria-labelledby="experience-title">
+        <div class="section-heading"><h2 id="experience-title">Research Experience</h2></div>
+        <article class="experience-row">
+          <div class="institution-icon"><img src="./assets/ZJU_icon.png" alt="" width="34" height="34" loading="lazy"></div>
+          <div>
+            <h3><a href="http://www.cad.zju.edu.cn/" target="_blank" rel="noopener">State Key Laboratory of CAD&amp;CG</a> <span>· <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener">Zhejiang University</a></span></h3>
+            <p class="experience-description">Advisor: <a href="https://changqingzou.weebly.com/" target="_blank" rel="noopener">Prof. Changqing Zou</a> · Working closely with <a href="https://plankson.github.io/" target="_blank" rel="noopener">Yunpeng Qing</a> · RL and world models</p>
+          </div>
+          <p class="experience-date"><time datetime="2025-09">Sep 2025</time> – Present</p>
+        </article>
+        <article class="experience-row">
+          <div class="institution-icon institution-icon--emblem"><img src="./assets/Westlake_icon.png" alt="" width="34" height="34" loading="lazy"></div>
+          <div>
+            <h3><a href="https://milab.westlake.edu.cn/" target="_blank" rel="noopener">MiLAB</a> <span>· <a href="https://en.westlake.edu.cn/" target="_blank" rel="noopener">Westlake University</a></span></h3>
+            <p class="experience-description">Summer Research Intern · Advisor: <a href="https://en.westlake.edu.cn/faculty/donglin-wang.html" target="_blank" rel="noopener">Prof. Donglin Wang</a> · Egocentric data and VLA</p>
+          </div>
+          <p class="experience-date"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-09">Sep 2026</time></p>
+        </article>
+      </section>
+    </div>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><p>© <span id="year">2026</span> Yuheng Huang<span class="footer-separator">·</span><span>Inspired by</span> <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a></p><p>Last updated: November 2026</p></div></footer>
-  <dialog id="figure-dialog" aria-labelledby="figure-caption"><button id="close-dialog" class="dialog-close" type="button" aria-label="Close figure">×</button><img id="figure-full" alt=""><p id="figure-caption"></p></dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Yuheng Huang<span class="footer-separator">·</span>Inspired by <a href="https://github.com/academicpages/academicpages.github.io" target="_blank" rel="noopener">AcademicPages</a> &amp; <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a></p>
+      <p>Last updated: December 2026</p>
+    </div>
+  </footer>
+
+  <dialog id="figure-dialog" aria-labelledby="figure-caption">
+    <button id="close-dialog" class="dialog-close" type="button" aria-label="Close figure">×</button>
+    <img id="figure-full" alt="">
+    <p id="figure-caption"></p>
+  </dialog>
 </body>
 </html>
