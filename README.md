@@ -34,6 +34,6 @@ RESUME_PUBLIC=1 node scripts/export-pdf.mjs personal-site/dist/assets/resume-en.
 
 ## 托管与内容
 
-站点由 GitHub Pages 托管，公开地址为 https://yuhenghuang-ai.github.io/ ，发布仓库为 [yuhenghuang-ai/yuhenghuang-ai.github.io](https://github.com/yuhenghuang-ai/yuhenghuang-ai.github.io)。`dist/` 是发布源；更新时将其内容同步到仓库根目录并推送到 `main` 分支。
+站点由 GitHub Pages 托管，公开地址为 https://yuhenghuang-ai.github.io/ ，发布仓库为 [yuhenghuang-ai/yuhenghuang-ai.github.io](https://github.com/yuhenghuang-ai/yuhenghuang-ai.github.io)。`dist/` 是发布源；更新时将其内容同步到仓库根目录并推送到 `main` 分支。另一个 Sites 项目保持为仅所有者访问。
 
 研究经历和个人贡献按上级目录中的最新版英文简历整理。ActField 的预印本标题和作者顺序来自 [arXiv](https://arxiv.org/abs/2611.30659)。头像使用 `portrait_square_v3.jpeg`，网站副本保留原图画质。
